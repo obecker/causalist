@@ -1,6 +1,6 @@
 [versions]
 kotest = "6.2.7"
-kotshi = "4.0.1"
+kotshi = "4.1.0"
 
 [libraries]
 http4k-bom = "org.http4k:http4k-bom:6.61.0.0"
