@@ -1,5 +1,5 @@
 [versions]
-kotest = "6.2.7"
+kotest = "6.3.0"
 kotshi = "4.0.1"
 
 [libraries]
